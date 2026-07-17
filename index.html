@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  >
+
+  <meta name="theme-color" content="#f4f1eb">
+
+  <title>Не нажимай</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="game" id="game">
+    <section class="game-content" id="gameContent">
+      <p class="label">
+        Очень серьёзная игра
+      </p>
+
+      <h1 class="title" id="title">
+        Главное правило
+      </h1>
+
+      <p class="message" id="message">
+        Просто не нажимай на кнопку.
+      </p>
+
+      <div class="button-zone" id="buttonZone">
+        <button
+          class="main-button"
+          id="mainButton"
+          type="button"
+        >
+          НЕ НАЖИМАЙ
+        </button>
+      </div>
+
+      <p class="counter" id="counter">
+        Нажатий: 0
+      </p>
+    </section>
+
+    <div
+      class="effects"
+      id="effects"
+      aria-hidden="true"
+    ></div>
+
+    <div
+      class="trap-message hidden"
+      id="trapMessage"
+    >
+      ЛОВУШКА!
+    </div>
+
+    <section
+      class="final-screen hidden"
+      id="finalScreen"
+    >
+      <div class="final-card">
+        <div class="trophy">🏆</div>
+
+        <p class="final-label">
+          Эксперимент завершён
+        </p>
+
+        <h2>Ты победила!</h2>
+
+        <p class="final-text">
+          Ты успешно сделала единственное,
+          чего тебя просили не делать.
+        </p>
+
+        <article class="result-card">
+          <span class="result-name">
+            Уровень упрямства
+          </span>
+
+          <strong class="result-percent">
+            100%
+          </strong>
+
+          <h3 id="stubbornnessTitle">
+            Кнопкодав века
+          </h3>
+
+          <p id="stubbornnessText">
+            Ты увидела предупреждение
+            и восприняла его как личный вызов.
+          </p>
+        </article>
+
+        <article class="result-card">
+          <span class="result-name">
+            Безумие кнопки
+          </span>
+
+          <strong class="result-percent">
+            100%
+          </strong>
+
+          <h3 id="madnessTitle">
+            Разговаривает с JavaScript
+          </h3>
+
+          <p id="madnessText">
+            Кнопка больше не доверяет людям
+            и боится указателя мыши.
+          </p>
+        </article>
+
+        <section class="mini-prize">
+          <div class="prize-icon">🎖️</div>
+
+          <div>
+            <span>Мини-приз</span>
+
+            <strong>
+              Значок «Я всё равно нажала»
+            </strong>
+
+            <p>
+              За силу воли, направленную
+              совершенно не в ту сторону.
+            </p>
+          </div>
+        </section>
+
+        <button
+          class="restart-button"
+          id="restartButton"
+          type="button"
+        >
+          Не нажимать снова
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
